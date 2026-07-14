@@ -1,11 +1,10 @@
-````markdown
 # Functional Treat
 
-A menu-driven Python application that demonstrates the use of Python built-in functions, recursion, lambda functions, filtering, sorting, NumPy, and functions returning multiple values to perform basic data analysis on a one-dimensional array.
+A menu-driven Python application that demonstrates Python built-in functions, recursion, lambda functions, filtering, sorting, NumPy, and functions returning multiple values to perform basic data analysis on a one-dimensional array.
 
 ---
 
-##Features
+## Features
 
 - Input a 1D array of integers
 - Display data summary using built-in functions
@@ -13,47 +12,36 @@ A menu-driven Python application that demonstrates the use of Python built-in fu
 - Filter data based on a threshold value
 - Sort data in ascending or descending order
 - Display dataset statistics (minimum, maximum, and mean)
-- Menu-driven user interface
+- Menu-driven interface
 
 ---
 
-##Technologies Used
+## Technologies Used
 
 - Python 3
 - NumPy
 
 ---
 
-## Project Structure
-
-```
-Data_Analyzer/
-│
-├── main.py
-└── README.md
-```
-
----
-
-##Menu Options
+## Menu Options
 
 ### 1. Input Data
 - Accepts space-separated integer values.
-- Stores them in a list.
+- Stores the values in a list.
 
 ### 2. Display Data Summary
-Shows:
+Displays:
 - Total elements
 - Minimum value
 - Maximum value
-- Sum of values
+- Sum of all values
 - Average value
 
 ### 3. Calculate Factorial
-- Uses recursion to calculate the factorial of a number.
+- Calculates the factorial of a number using recursion.
 
 ### 4. Filter Data by Threshold
-- Filters and displays values greater than or equal to the threshold using `filter()` and `lambda`.
+- Filters values greater than or equal to the threshold using `filter()` and `lambda`.
 
 ### 5. Sort Data
 Supports:
@@ -61,37 +49,41 @@ Supports:
 - Descending order
 
 ### 6. Display Dataset Statistics
-Returns multiple values:
-- Minimum
-- Maximum
-- Mean
+Returns:
+- Minimum value
+- Maximum value
+- Mean value
 
 ### 7. Exit
-Terminates the program.
+- Closes the program.
 
 ---
-##Concepts Used
+
+## Python Concepts Used
 
 - Functions
 - Recursion
 - Lambda Functions
 - Filter Function
-- Sorting
 - Built-in Functions
-- NumPy
+- Sorting
+- NumPy Library
 - Multiple Return Values
+- While Loop
 - Conditional Statements
-- Loops
 - User Input
 
 ---
-##Learning Outcomes
 
-This project helps understand:
+## Learning Outcomes
 
-- Data processing in Python
-- Recursive programming
-- Functional programming using lambda
-- Sorting and filtering techniques
-- Working with NumPy
-- Building interactive console applications
+By completing this project, you will learn:
+
+- How to work with lists in Python
+- Using built-in functions for data analysis
+- Recursive function implementation
+- Functional programming using `lambda` and `filter`
+- Sorting techniques
+- Using NumPy for statistical calculations
+- Returning multiple values from a function
+- Building a menu-driven console application
